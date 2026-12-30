@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="400" viewBox="0 0 560 400">
+<rect width="560" height="400" fill="#fff"/>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="none" stroke="#17212b" stroke-width="1.5"/></marker></defs>
+<g stroke="#17212b" stroke-width="2" fill="none"><path d="M28 195H530" marker-end="url(#arrow)"/><path d="M150 365V25" marker-end="url(#arrow)"/></g>
+<g stroke="#aab7c4" stroke-width="1.4" stroke-dasharray="7 6"><path d="M150 70H245"/><path d="M150 320H415"/></g>
+<path d="M85 195 C115 125 185 70 245 70 C320 70 365 155 380 195 C400 245 400 320 415 320 C465 320 493 240 505 195" fill="none" stroke="#3569b7" stroke-width="4" stroke-linecap="round"/>
+<path d="M85 195L245 70L415 320" fill="none" stroke="#17212b" stroke-width="2.5" stroke-linejoin="round"/>
+<g fill="#fff" stroke="#3569b7" stroke-width="2.5"><circle cx="245" cy="70" r="4.5"/><circle cx="415" cy="320" r="4.5"/></g>
+<g fill="#17212b" font-family="Arial,sans-serif" font-size="20"><text x="538" y="190">x</text><text x="160" y="24">y</text><text x="132" y="218">O</text><text x="66" y="221">A</text><text x="238" y="54">B</text><text x="423" y="346">C</text></g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="400" viewBox="0 0 560 400">
+<rect width="560" height="400" fill="#fff"/>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="none" stroke="#17212b" stroke-width="1.5"/></marker></defs>
+<g stroke="#17212b" stroke-width="2" fill="none"><path d="M28 200H530" marker-end="url(#arrow)"/><path d="M135 365V28" marker-end="url(#arrow)"/></g>
+<g stroke="#aab7c4" stroke-width="1.4" stroke-dasharray="7 6"><path d="M135 75H205"/><path d="M135 325H405"/></g>
+<path d="M85 200 C105 115 148 75 205 75 C270 75 320 158 340 200 C365 252 385 325 405 325 C465 325 490 245 500 200" fill="none" stroke="#3569b7" stroke-width="4" stroke-linecap="round"/>
+<g fill="#17212b" font-family="Arial,sans-serif" font-size="19"><text x="538" y="194">x</text><text x="144" y="26">y</text><text x="142" y="222">O</text><text x="109" y="82">2</text><text x="99" y="333">−2</text><text x="82" y="232" text-anchor="middle">−π/12</text><text x="500" y="232" text-anchor="middle">11π/12</text></g>
+</svg>
